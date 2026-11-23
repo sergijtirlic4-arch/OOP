@@ -22,6 +22,10 @@
   <Project Path="15_homeworke/15_homeworke.vcxproj" Id="bfc1226b-d107-4508-8fad-3a0dbdf505f6" />
   <Project Path="15_inheritance/15_inheritance.vcxproj" Id="e2ba1531-6f9b-4496-8e53-268e91381c66" />
   <Project Path="16_polimorphism/16_polimorphism.vcxproj" Id="49e3d917-943e-4cd2-a0e8-958906907fb2" />
+  <Project Path="17_abstract_class/17_abstract_class.vcxproj" Id="1243c13b-e41d-47d8-8190-88cefc3c15e9" />
+  <Project Path="17_homeworke/17_homeworke.vcxproj" Id="99d55f1f-55c3-4961-bfa2-cb28687b8cbc" />
+  <Project Path="18_virtual_destructor/18_virtual_destructor.vcxproj" Id="e0453da7-5895-462e-8c54-813e226d82fc" />
+  <Project Path="19_aggregation_composition/19_aggregation_composition.vcxproj" Id="625cd708-5736-432b-b9c0-b0b96fcc9580" />
   <Project Path="2_ConstructorsDestructor/2_ConstructorsDestructor.vcxproj" Id="545c6867-1ee5-419f-a765-146fd88c3da2" />
   <Project Path="2_homeworke/2_homeworke.vcxproj" Id="e2b36684-d78d-4b0f-89b0-d279c13bb303" />
   <Project Path="OOP/OOP.vcxproj" Id="0836ff2a-5e13-4a90-b09b-1f6d3b10b597" />
