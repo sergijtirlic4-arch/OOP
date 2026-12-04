@@ -26,7 +26,12 @@
   <Project Path="17_homeworke/17_homeworke.vcxproj" Id="99d55f1f-55c3-4961-bfa2-cb28687b8cbc" />
   <Project Path="18_virtual_destructor/18_virtual_destructor.vcxproj" Id="e0453da7-5895-462e-8c54-813e226d82fc" />
   <Project Path="19_aggregation_composition/19_aggregation_composition.vcxproj" Id="625cd708-5736-432b-b9c0-b0b96fcc9580" />
+  <Project Path="21_exceptions/21_exceptions.vcxproj" Id="48dc2516-f1cb-4a03-ac23-9cd38f43ce5c" />
+  <Project Path="21_homeworke/21_homeworke.vcxproj" Id="7caaf132-d3a2-4d86-8500-8355302d3f1b" />
+  <Project Path="22_vector/22_vector.vcxproj" Id="eb605311-0826-49b4-a1a7-b95dc192d712" />
+  <Project Path="24_string_and_list/24_string_and_list.vcxproj" Id="500eefe8-98d2-460e-9f68-1a4478fd9ebb" />
   <Project Path="2_ConstructorsDestructor/2_ConstructorsDestructor.vcxproj" Id="545c6867-1ee5-419f-a765-146fd88c3da2" />
   <Project Path="2_homeworke/2_homeworke.vcxproj" Id="e2b36684-d78d-4b0f-89b0-d279c13bb303" />
+  <Project Path="Final_Project/Final_Project.vcxproj" Id="28f4d35e-17a4-4bff-a5b3-927d63b28a6b" />
   <Project Path="OOP/OOP.vcxproj" Id="0836ff2a-5e13-4a90-b09b-1f6d3b10b597" />
 </Solution>
